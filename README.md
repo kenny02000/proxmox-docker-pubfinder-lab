@@ -6,7 +6,7 @@ The demo searches Geoapify Places and sorts nearby pubs by distance. It does not
 
 ## Project files
 
-Download and extract the [complete source bundle](proxmox-docker-pubfinder-lab-source.zip). It contains the documentation and pubfinder app folder used below.
+Download and extract the [updated source bundle](proxmox-docker-pubfinder-lab-source-mini-pc-verified.zip). It contains the installation docs, Docker configuration, and Pub Finder app.
 
 ## Before you begin
 
@@ -43,9 +43,9 @@ On the Ubuntu VM, follow Docker’s official guide: https://docs.docker.com/engi
 
 The app sends a search area and key to Geoapify. Browser location asks your permission and is used for the search. Review the provider’s privacy terms and limits. This demo is for a trusted home network; public hosting needs HTTPS, authentication, and rate limits. Follow map attribution at https://www.openstreetmap.org/copyright
 
-## Project status
+## Project test status
 
-Prepared for a generic home PC/server. The Proxmox install and app have not yet been verified on physical hardware by project maintainers. Open an issue with hardware details and errors if something fails.
+Proxmox VE was successfully installed and verified by the project owner and a friend on a mini PC. The exact Proxmox release has not yet been recorded. The Ubuntu guest, Docker setup, Pub Finder container, and Geoapify search remain separate checks and are not being claimed as tested here.
 
 ## Official references
 
