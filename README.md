@@ -39,7 +39,7 @@ On the Ubuntu VM, follow Docker’s official guide: https://docs.docker.com/engi
 2. Extract the source bundle. Copy the pubfinder folder to your Ubuntu VM.
 3. In pubfinder, make a private .env file from .env.example and set GEOAPIFY_API_KEY=your_key. The .env file is ignored by Git.
 4. In that folder run docker compose up -d --build. Check logs with docker compose logs -f.
-5. On your home network open http://VM-IP:3000. Browser location usually needs localhost or HTTPS; otherwise enter latitude and longitude manually. Stop with docker compose down.
+5. On your home network open http://VM-IP:8080. Browser location usually needs localhost or HTTPS; otherwise enter latitude and longitude manually. Stop with docker compose down.
 
 The app sends a search area and key to Geoapify. Browser location asks your permission and is used for the search. Review the provider’s privacy terms and limits. This demo is for a trusted home network; public hosting needs HTTPS, authentication, and rate limits. Follow map attribution at https://www.openstreetmap.org/copyright
 
